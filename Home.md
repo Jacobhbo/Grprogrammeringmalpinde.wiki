@@ -10,13 +10,19 @@ Det her er et simpelt konsolprogram hvor man skriver sit navn og derfeter udskri
 ![image](https://user-images.githubusercontent.com/111510486/234837850-078e188d-eac3-4f9c-800c-a28d63a2e86c.png)
 
 **2. Eleven kan vælge en hensigtsmæssig datatype til en opgave.**                                                                                      
- 
+ // SKRIV BETYDNING PÅ ALLE SAMMEN
 1. The integral types
 2. The floating-points types
+3. The decimal type
+4. The char type
+5. The bool type
 <img src="https://user-images.githubusercontent.com/111510486/234839947-992c4d6f-ec97-45f5-8d21-b11f337e7bda.png" width="500" height="300">
 <img src="https://user-images.githubusercontent.com/111510486/234840734-1539c34d-deae-4618-8272-49c1b7e6ebdd.png" width="400" height="300">
 <img src="https://user-images.githubusercontent.com/111510486/234842665-654e6794-7f12-4004-9a86-73b0b00f6f11.png" width="325" height="150">
 <img src="https://user-images.githubusercontent.com/111510486/234842943-03749f56-2f4c-4350-9899-3e6f9917bbd7.png" width="325" height="150">
+<img src="https://user-images.githubusercontent.com/111510486/234851469-94403e7a-6656-4d23-949e-749be35072c0.png" width="325" height="150">
+<img src="https://user-images.githubusercontent.com/111510486/234851933-44978fc1-8e42-4211-9498-3b6a85a59af4.png" width="325" height="150">
+
 
 
 3. Eleven kan oprette og gøre brug af både enkelt- og multidimensionelle arrays.
