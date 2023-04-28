@@ -11,7 +11,7 @@ Det her er et simpelt konsolprogram hvor man skriver sit navn og derfeter udskri
 
 **2. Eleven kan vælge en hensigtsmæssig datatype til en opgave.**                                                                                      
  // SKRIV BETYDNING PÅ ALLE SAMMEN
-1. The integral types
+1. The integral types. C# supports eight integer types that represent various ranges of integral numbers.
 2. The floating-points types
 3. The decimal type
 4. The char type
