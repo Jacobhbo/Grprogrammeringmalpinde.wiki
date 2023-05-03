@@ -1,4 +1,4 @@
-# Welcome to the Malpinde wiki!
+# Velkommen til Gr. Programmering Målpinde!
 https://subscription.packtpub.com/book/programming/9781789805864/2/ch02lvl1sec10/basic-data-types
 ### Målpinde:
 
