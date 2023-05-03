@@ -10,8 +10,8 @@ Det her er et simpelt konsolprogram hvor man skriver sit navn og derfeter udskri
 ![image](https://user-images.githubusercontent.com/111510486/234837850-078e188d-eac3-4f9c-800c-a28d63a2e86c.png)
 
 **2. Eleven kan vælge en hensigtsmæssig datatype til en opgave.**                                                                                      
- // SKRIV BETYDNING PÅ ALLE SAMMEN
-1. The integral types. C# supports eight integer types that represent various ranges of integral numbers.
+
+1. The integral types. C# understøtter otte heltalstyper, der repræsenterer forskellige intervaller af integrale tal.
 2. The floating-points types. The floating-point types are used to represent numbers having fractional components.
 3. The decimal type. The decimal type can represent up to 28 decimal places.
 4. The char type. The character type is used to represent a 16-bit Unicode character.
