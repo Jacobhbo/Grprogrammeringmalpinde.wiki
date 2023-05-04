@@ -69,7 +69,9 @@ Det her er et simpelt konsolprogram hvor man skriver sit navn og derfeter udskri
 oprette et Git repository, som er en samling af filer og mapper, der indeholder ens projekt.
 
 git init: Initialiserer et nyt Git repository i den aktuelle mappe.
+
 git add .: Tilføjer alle ændringer i den aktuelle mappe til staging area.
+
 git commit -m "Commit besked": Commite de ændringer, der er tilføjet til staging 
 
 10. Eleven kan benytte et debugging-værktøj.
