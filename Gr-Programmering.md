@@ -47,6 +47,8 @@ Det her er et simpelt konsolprogram hvor man skriver sit navn og derfeter udskri
 
 **Betingelse:**
 
+IF statement:
+
 ![image](https://user-images.githubusercontent.com/111510486/235780472-38c5c47a-7084-4d2d-86f0-f9765ef0825a.png)
 
 
