@@ -40,6 +40,9 @@ Det her er et simpelt konsolprogram hvor man skriver sit navn og derfeter udskri
 
 
 5. Eleven kan diagrammere sit arbejde.
+
+USE CASE diagram:
+
 <img src="https://user-images.githubusercontent.com/111510486/235779078-4cbf4367-f90e-409a-9033-368bede2dcd4.png" width="525" height="450">
 
 
