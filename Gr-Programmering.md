@@ -31,7 +31,8 @@ Det her er et simpelt konsolprogram hvor man skriver sit navn og derfeter udskri
 ![image](https://user-images.githubusercontent.com/111510486/236151383-fa6d3fa7-9d38-4794-9c65-030f66b830ff.png)
 
 
-<img src="https://user-images.githubusercontent.com/111510486/235724459-90503cf0-abd1-458d-b5e6-d1b8744fdf0f.png" width="325" height="150">
+![image](https://user-images.githubusercontent.com/111510486/236952794-94274416-593d-40c2-acbb-faafb29618d1.png)
+
 
 4. Eleven kan erklære og anvende simple metoder.
 
