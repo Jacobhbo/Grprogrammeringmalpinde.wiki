@@ -62,6 +62,7 @@ IF statement:
 
 ![image](https://user-images.githubusercontent.com/111510486/235782312-6f50e52f-7a04-4351-8165-a120d29df33e.png)
 
+konstant en værdi, der ikke kan ændres under kørslen af programmet.
 
 ![image](https://user-images.githubusercontent.com/111510486/235782236-58a9020a-eef3-4e2f-b017-87c6b9ef9aa0.png)
 
