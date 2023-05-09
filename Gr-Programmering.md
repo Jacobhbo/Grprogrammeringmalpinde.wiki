@@ -3,11 +3,25 @@ https://subscription.packtpub.com/book/programming/9781789805864/2/ch02lvl1sec10
 ### Målpinde:
 
 
-**1. Eleven kan anvende et programmeringssprog til at udarbejde mindre**
-konsolprogrammer, herunder fejlfinde og teste dem.
+1. Eleven kan anvende et programmeringssprog til at udarbejde mindre konsolprogrammer, herunder fejlfinde og teste dem.
 
 Det her er et simpelt konsolprogram hvor man skriver sit navn og derfeter udskriver en personlig hilsen
-![image](https://user-images.githubusercontent.com/111510486/234837850-078e188d-eac3-4f9c-800c-a28d63a2e86c.png)
+```
+using System;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+       Console.WriteLine("Hej Verden!");
+       Console.Write("Indtast dit navn: );
+       string navn = Console.ReadLine();
+       Console.WriteLine($"Velkommen, {navn}!");
+       Console.ReadKey();
+    }
+}
+
+```
 
 **2. Eleven kan vælge en hensigtsmæssig datatype til en opgave.**                                                                                      
 
@@ -28,22 +42,49 @@ Det her er et simpelt konsolprogram hvor man skriver sit navn og derfeter udskri
 
 3. Eleven kan oprette og gøre brug af både enkelt- og multidimensionelle arrays.
 
-![image](https://user-images.githubusercontent.com/111510486/236151383-fa6d3fa7-9d38-4794-9c65-030f66b830ff.png)
+```
+// Erklærer enkeltdimensionelt array
+string[] Books = new string[5];
+Books[0] = "C#";
+Books[1] = "Java";
+Books[2] = "VB.NET";
+Books[3] = "C++";
+Books[4] = "C";
 
+fx Console.WriteLine([Books[1]);
+```
 
-![image](https://user-images.githubusercontent.com/111510486/236952794-94274416-593d-40c2-acbb-faafb29618d1.png)
+```
+int[,] arr2d = new int[3,2]{  
+                              {1, 2},
+                              {3, 4},
+                              {5, 6}
+                           };
+arr2d[0, 0]; // retunere 1
+arr2d[2, 1]; // retunere 6
+```
+
 
 
 4. Eleven kan erklære og anvende simple metoder.
 
-![image](https://user-images.githubusercontent.com/111510486/235778572-aa739fa5-8e95-47ac-a656-821e6a04c57e.png)
+```
+static void Chorizo()
+{
+  Console.WriteLine("Chorizo er bussin");
+}
 
+static void Main(string[] args)
+{
+Chorizo();
+}
+```
 
 5. Eleven kan diagrammere sit arbejde.
 
 USE CASE diagram:
 
-<img src="https://user-images.githubusercontent.com/111510486/235779078-4cbf4367-f90e-409a-9033-368bede2dcd4.png" width="525" height="450">
+<img src="https://user-images.githubusercontent.com/111510486/235779078-4cbf4367-f90e-409a-9033-368bede2dcd4.png" width="600" height="450">
 
 
 
@@ -51,29 +92,58 @@ USE CASE diagram:
 
 **Betingelse:**
 
-IF statement:
+**IF statement:**
+```
+int x = 10;
+if (x > 5) {
+    Console.WriteLine("x er større end 5");
+} else {
+    Console.WriteLine("x er mindre end eller lig med 5");
+}
+```
 
-![image](https://user-images.githubusercontent.com/111510486/235780472-38c5c47a-7084-4d2d-86f0-f9765ef0825a.png)
+**Do-While:**
 
-
-**Sekvens:**
-
-![image](https://user-images.githubusercontent.com/111510486/235784301-0122af26-ced5-469f-b7a4-13ef1012a47f.png)
+```
+int count = 0;
+do
+{
+    Console.WriteLine("Count er: " + count);
+    count++;
+}
+while (count < 5);
+```
 
 
 7. Eleven kan erklære og bruge variable samt konstanter.
 
-![image](https://user-images.githubusercontent.com/111510486/235782312-6f50e52f-7a04-4351-8165-a120d29df33e.png)
+```
+int a = 5;
+int b = 7;
+int sum = a + b;
+Console.WriteLine("Summen af {0} og {1} er {2}", a, b, sum);
+```
+
+
 
 konstant en værdi, der ikke kan ændres under kørslen af programmet.
 
-![image](https://user-images.githubusercontent.com/111510486/235782236-58a9020a-eef3-4e2f-b017-87c6b9ef9aa0.png)
-
+```
+const double pi = 3.141592653589793;
+double radius = 5;
+double area = pi * radius * radius;
+Console.WriteLine("Arealet af en cirkel med radius {0} er {1}", radius, area);
+```
 
 8. Eleven kan redegøre for brugen af kodekommentar.
 
-![image](https://user-images.githubusercontent.com/111510486/235777987-3d46ce6f-06e0-45ab-930c-13f109e86765.png)
-
+```
+// Denne metode tager to tal som input og returnerer deres sum.
+public int AddNumbers(int a, int b)
+{
+   int sum = a + b;
+   return sum;
+```
 
 
 9. Eleven kan versionsstyre sit arbejde.
