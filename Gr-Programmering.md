@@ -163,11 +163,19 @@ git commit -m "Commit besked": Commite de ændringer, der er tilføjet til stagi
 11. Eleven kan vælge hensigtsmæssige datatyper til variable og metoder.
 
 **En char-datatype er mere effektiv til at gemme en enkelt karakter og tager mindre hukommelsesplads end en string-datatype.**
-
-![image](https://user-images.githubusercontent.com/111510486/235784793-f951c72d-e764-4208-ab1f-64cf17fdd6f2.png)
-
+```
+char myChar = 'a';
+```
 
 12. Eleven kan erklære og oprette metoder i et objekt med og uden returværdi og parametre, samt gøre brug af disse.
 
-![image](https://user-images.githubusercontent.com/111510486/235785473-bf00f8c0-bfbb-455e-9b93-b26edbc7b96f.png)
+```
+public void SayHello()
+{
+   Console.WriteLine("Hello, world!");
+}
+
+// Kalder metoden
+SayHello();
+```
 
