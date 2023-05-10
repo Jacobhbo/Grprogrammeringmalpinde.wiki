@@ -1,9 +1,8 @@
 # Velkommen til Gr. Programmering Målpinde!
-https://subscription.packtpub.com/book/programming/9781789805864/2/ch02lvl1sec10/basic-data-types
 ### Målpinde:
 
 
-1. Eleven kan anvende et programmeringssprog til at udarbejde mindre konsolprogrammer, herunder fejlfinde og teste dem.
+**1. Eleven kan anvende et programmeringssprog til at udarbejde mindre konsolprogrammer, herunder fejlfinde og teste dem.**
 
 Det her er et simpelt konsolprogram hvor man skriver sit navn og derfeter udskriver en personlig hilsen
 ```
@@ -40,7 +39,7 @@ class Program
 
 
 
-3. Eleven kan oprette og gøre brug af både enkelt- og multidimensionelle arrays.
+**3. Eleven kan oprette og gøre brug af både enkelt- og multidimensionelle arrays.**
 
 ```
 // Erklærer enkeltdimensionelt array
@@ -66,7 +65,7 @@ arr2d[2, 1]; // retunere 6
 
 
 
-4. Eleven kan erklære og anvende simple metoder.
+**4. Eleven kan erklære og anvende simple metoder.**
 
 ```
 static void Chorizo()
@@ -80,7 +79,7 @@ Chorizo();
 }
 ```
 
-5. Eleven kan diagrammere sit arbejde.
+**5. Eleven kan diagrammere sit arbejde.**
 
 USE CASE diagram:
 
@@ -88,7 +87,7 @@ USE CASE diagram:
 
 
 
-6. Eleven kan benytte forskellige kontrolstrukturer.
+**6. Eleven kan benytte forskellige kontrolstrukturer.**
 
 **Betingelse:**
 
@@ -115,7 +114,7 @@ while (count < 5);
 ```
 
 
-7. Eleven kan erklære og bruge variable samt konstanter.
+**7. Eleven kan erklære og bruge variable samt konstanter.**
 
 ```
 int a = 5;
@@ -135,7 +134,7 @@ double area = pi * radius * radius;
 Console.WriteLine("Arealet af en cirkel med radius {0} er {1}", radius, area);
 ```
 
-8. Eleven kan redegøre for brugen af kodekommentar.
+**8. Eleven kan redegøre for brugen af kodekommentar.**
 
 ```
 // Denne metode tager to tal som input og returnerer deres sum.
@@ -146,8 +145,8 @@ public int AddNumbers(int a, int b)
 ```
 
 
-9. Eleven kan versionsstyre sit arbejde.
-oprette et Git repository, som er en samling af filer og mapper, der indeholder ens projekt.
+**9. Eleven kan versionsstyre sit arbejde.**
+**oprette et Git repository, som er en samling af filer og mapper, der indeholder ens projekt.**
 
 git init: Initialiserer et nyt Git repository i den aktuelle mappe.
 
@@ -155,19 +154,19 @@ git add .: Tilføjer alle ændringer i den aktuelle mappe til staging area.
 
 git commit -m "Commit besked": Commite de ændringer, der er tilføjet til staging 
 
-10. Eleven kan benytte et debugging-værktøj.
+**10. Eleven kan benytte et debugging-værktøj.**
 
 ![image](https://user-images.githubusercontent.com/111510486/235783956-b581baac-c7da-4040-9269-ea7b041cb673.png)
 
 
-11. Eleven kan vælge hensigtsmæssige datatyper til variable og metoder.
+**11. Eleven kan vælge hensigtsmæssige datatyper til variable og metoder.**
 
 **En char-datatype er mere effektiv til at gemme en enkelt karakter og tager mindre hukommelsesplads end en string-datatype.**
 ```
 char myChar = 'a';
 ```
 
-12. Eleven kan erklære og oprette metoder i et objekt med og uden returværdi og parametre, samt gøre brug af disse.
+**12. Eleven kan erklære og oprette metoder i et objekt med og uden returværdi og parametre, samt gøre brug af disse.**
 
 ```
 public void SayHello()
