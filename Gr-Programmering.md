@@ -25,10 +25,10 @@ class Program
 **2. Eleven kan vælge en hensigtsmæssig datatype til en opgave.**                                                                                      
 
 1. The integral types. C# understøtter otte heltalstyper, der repræsenterer forskellige intervaller af integrale tal.
-2. The floating-points types. The floating-point types are used to represent numbers having fractional components.
-3. The decimal type. The decimal type can represent up to 28 decimal places.
-4. The char type. The character type is used to represent a 16-bit Unicode character.
-5. The bool type. C# uses the bool keyword to represent the Boolean type.
+2. The floating-points types. De flydende kommatyper bruges til at repræsentere tal med brøkkomponenter.
+3. The decimal type. Decimaltypen kan repræsentere op til 28 decimaler.
+4. The char type. Tegntypen bruges til at repræsentere et 16-bit Unicode-tegn.
+5. The bool type. C# bruger nøgleordet bool til at repræsentere den boolske type.
 <img src="https://user-images.githubusercontent.com/111510486/234839947-992c4d6f-ec97-45f5-8d21-b11f337e7bda.png" width="500" height="300">
 <img src="https://user-images.githubusercontent.com/111510486/234840734-1539c34d-deae-4618-8272-49c1b7e6ebdd.png" width="400" height="300">
 <img src="https://user-images.githubusercontent.com/111510486/234842665-654e6794-7f12-4004-9a86-73b0b00f6f11.png" width="325" height="150">
